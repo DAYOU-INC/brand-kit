@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="KaiTi, STKaiti, 'Comic Sans MS', cursive" fill="none" stroke="#555" stroke-width="2" stroke-linecap="round">
+  <title>线框图：新建报销单（设计师手绘，示例）</title>
+  <rect x="8" y="8" width="784" height="504" fill="#fff" stroke="#999" stroke-dasharray="6 6"/>
+  <g fill="#333" stroke="none" font-size="26"><text x="40" y="62">新建报销单</text></g>
+  <g fill="#777" stroke="none" font-size="15"><text x="40" y="88">说明：提交后经理审批，超 5000 财务复核</text></g>
+  <path d="M38 112 L762 110 L763 330 L39 332 Z"/>
+  <g fill="#333" stroke="none" font-size="18"><text x="60" y="146">费用信息</text></g>
+  <g fill="#333" stroke="none" font-size="16">
+    <text x="60" y="182">费用类型 *</text><text x="290" y="182">金额 *</text><text x="520" y="182">发生日期 *</text>
+    <text x="60" y="262">用途说明 *</text>
+  </g>
+  <path d="M60 194 L262 193 L263 228 L61 229 Z"/><path d="M240 204 l8 10 l8 -10"/>
+  <path d="M290 194 L492 195 L491 229 L289 228 Z"/>
+  <path d="M520 193 L742 194 L741 228 L521 229 Z"/>
+  <path d="M60 274 L742 273 L743 316 L61 317 Z"/>
+  <g stroke="#bbb"><path d="M74 288 h360"/><path d="M74 302 h240"/></g>
+  <path d="M520 372 L628 371 L629 410 L521 411 Z"/>
+  <path d="M644 371 L762 372 L761 411 L643 410 Z" fill="#ddd"/>
+  <g fill="#333" stroke="none" font-size="16"><text x="540" y="397">存为草稿</text><text x="668" y="397">提交审批</text></g>
+  <g fill="#c0392b" stroke="none" font-size="14">
+    <text x="300" y="250">← 金额上限？</text>
+    <text x="40" y="460">备注：错误提示放字段下面；提交时按钮要有加载</text>
+  </g>
+</svg>

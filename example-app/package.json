@@ -1,0 +1,32 @@
+{
+  "name": "acme-console-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "brand-kit 示例：虚构的 Acme 报销后台，演示把品牌规范扩展到组件、UED 规则和业务信息，给 AI 和人一起用",
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static",
+    "check": "node scripts/check-ui.mjs",
+    "shots": "node scripts/shots.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "allowScripts": {
+    "esbuild": true
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/react-vite": "^10.6.9",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
+    "storybook": "^10.6.9",
+    "vite": "^8.4.0"
+  }
+}

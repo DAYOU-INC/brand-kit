@@ -1,0 +1,3 @@
+/* 演示应用外框（不属于组件库） */
+body { margin: 0; background: var(--ui-color-bg); }
+.demo-nav { padding: var(--ui-space-2) var(--ui-space-8); background: var(--ui-color-surface); border-bottom: 1px solid var(--ui-color-border); }
