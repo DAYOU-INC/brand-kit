@@ -22,6 +22,7 @@ AI 有明确的入口（`AGENTS.md`），分两种角色：维护品牌库的 AI
 | 维护品牌库（人或 AI） | [docs/维护流程.md](docs/维护流程.md)、[docs/令牌规范.md](docs/令牌规范.md)、[docs/品牌规范写法.md](docs/品牌规范写法.md) |
 | 在其他项目里使用品牌规范（人或 AI） | [docs/接入指南.md](docs/接入指南.md) |
 | 想看完整例子 | [example/](example/README.md)：虚构品牌 Acme 的完整品牌库 |
+| 想把规范用到后台系统：组件、UED 规则、业务信息、规范展示站 | [example-app/](example-app/README.md)：虚构的 Acme 报销后台，含三种场景的 AI 用法和自动检查 |
 
 ## 快速开始
 
@@ -45,6 +46,7 @@ brand-kit/
 ├── schemas/      tokens.json、checks.json、brand-kit.json 的 JSON Schema
 ├── templates/    repo/：品牌库模板；brand/：品牌模板
 ├── example/      用模板生成的示例品牌库（虚构品牌 Acme）
+├── example-app/  示例后台系统：在品牌令牌之上加 UI 令牌、组件、UED 规则和规范展示站（不在发布包里）
 ├── docs/         方法论和各类规范
 └── test/         反例测试：每条校验规则都有一个故意写错的例子
 ```

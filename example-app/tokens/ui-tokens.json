@@ -1,0 +1,151 @@
+{
+  "$description": "Acme 后台的 UI 令牌：在品牌令牌（../example/acme/tokens.json）之上加一层后台界面要用的语义令牌。数值只在这里定义，出处是设计提供的 Acme 后台设计稿 v1（虚构）；{acme.xxx} 指向品牌令牌，品牌改了这里跟着变。生成：npm run tokens",
+  "color": {
+    "primary": {
+      "value": "{acme.color.brand.primary}",
+      "description": "主按钮、链接、选中态。取品牌主色"
+    },
+    "primary-hover": {
+      "value": "color-mix(in srgb, {acme.color.brand.primary} 80%, black)",
+      "description": "主色悬停、按下。由主色加深 20% 得到，主色改了跟着变"
+    },
+    "primary-soft": {
+      "value": "color-mix(in srgb, {acme.color.brand.primary} 10%, white)",
+      "description": "选中行、悬停行、聚焦外圈。由主色调浅得到"
+    },
+    "text": {
+      "value": "{acme.color.brand.ink}",
+      "description": "正文、标题"
+    },
+    "text-secondary": {
+      "value": "#5b6470",
+      "description": "说明文字、表头。白底上 5.9:1"
+    },
+    "text-disabled": {
+      "value": "#9aa3ad",
+      "description": "禁用文字，只用于禁用态"
+    },
+    "bg": {
+      "value": "#f6f7f8",
+      "description": "页面底色"
+    },
+    "surface": {
+      "value": "{acme.color.neutral.white}",
+      "description": "卡片、表格、弹窗底色"
+    },
+    "border": {
+      "value": "#d9dee3",
+      "description": "输入框、表格、卡片描边"
+    },
+    "success": {
+      "value": "#2e7d4f",
+      "description": "成功、已通过。只和文字一起用"
+    },
+    "success-soft": {
+      "value": "#e7f4ec",
+      "description": "成功浅底"
+    },
+    "warning": {
+      "value": "#a35c00",
+      "description": "警告、待处理。只和文字一起用"
+    },
+    "warning-soft": {
+      "value": "#fdf1e0",
+      "description": "警告浅底"
+    },
+    "danger": {
+      "value": "#c0392b",
+      "description": "错误、删除、驳回"
+    },
+    "danger-soft": {
+      "value": "#fbe9e7",
+      "description": "错误浅底"
+    },
+    "info": {
+      "value": "#2f6690",
+      "description": "提示信息"
+    },
+    "info-soft": {
+      "value": "#e8f0f7",
+      "description": "提示浅底"
+    }
+  },
+  "space": {
+    "1": {
+      "value": "4px",
+      "description": "图标和文字之间"
+    },
+    "2": {
+      "value": "8px",
+      "description": "组件内部、紧凑间距"
+    },
+    "3": {
+      "value": "12px",
+      "description": "表单项之间"
+    },
+    "4": {
+      "value": "16px",
+      "description": "卡片内边距、区块内"
+    },
+    "6": {
+      "value": "24px",
+      "description": "区块之间"
+    },
+    "8": {
+      "value": "32px",
+      "description": "页面边距"
+    }
+  },
+  "radius": {
+    "control": {
+      "value": "6px",
+      "description": "按钮、输入框、标签"
+    },
+    "card": {
+      "value": "{acme.radius.card}",
+      "description": "卡片、弹窗。取品牌卡片圆角"
+    }
+  },
+  "font": {
+    "family": {
+      "value": "{acme.font.body}",
+      "description": "界面统一用系统字体"
+    },
+    "size-sm": {
+      "value": "12px",
+      "description": "辅助说明、标签"
+    },
+    "size-md": {
+      "value": "14px",
+      "description": "正文、表格、表单（默认）"
+    },
+    "size-lg": {
+      "value": "16px",
+      "description": "区块标题"
+    },
+    "size-xl": {
+      "value": "20px",
+      "description": "页面标题，每页一个"
+    }
+  },
+  "size": {
+    "control": {
+      "value": "36px",
+      "description": "按钮、输入框高度"
+    },
+    "row": {
+      "value": "44px",
+      "description": "表格行高（标准密度）"
+    },
+    "modal": {
+      "value": "480px",
+      "description": "弹窗宽度"
+    }
+  },
+  "shadow": {
+    "modal": {
+      "value": "0 12px 32px rgba(20, 24, 28, 0.18)",
+      "description": "弹窗阴影"
+    }
+  }
+}

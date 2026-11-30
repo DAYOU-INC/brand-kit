@@ -1,0 +1,72 @@
+/* Acme 后台 UI 令牌：由 tokens/ui-tokens.json 生成，不要手改。先引入 ../example/build/acme/variables.css */
+
+:root {
+  /* 主按钮、链接、选中态。取品牌主色 */
+  --ui-color-primary: var(--acme-color-brand-primary);
+  /* 主色悬停、按下。由主色加深 20% 得到，主色改了跟着变 */
+  --ui-color-primary-hover: color-mix(in srgb, var(--acme-color-brand-primary) 80%, black);
+  /* 选中行、悬停行、聚焦外圈。由主色调浅得到 */
+  --ui-color-primary-soft: color-mix(in srgb, var(--acme-color-brand-primary) 10%, white);
+  /* 正文、标题 */
+  --ui-color-text: var(--acme-color-brand-ink);
+  /* 说明文字、表头。白底上 5.9:1 */
+  --ui-color-text-secondary: #5b6470;
+  /* 禁用文字，只用于禁用态 */
+  --ui-color-text-disabled: #9aa3ad;
+  /* 页面底色 */
+  --ui-color-bg: #f6f7f8;
+  /* 卡片、表格、弹窗底色 */
+  --ui-color-surface: var(--acme-color-neutral-white);
+  /* 输入框、表格、卡片描边 */
+  --ui-color-border: #d9dee3;
+  /* 成功、已通过。只和文字一起用 */
+  --ui-color-success: #2e7d4f;
+  /* 成功浅底 */
+  --ui-color-success-soft: #e7f4ec;
+  /* 警告、待处理。只和文字一起用 */
+  --ui-color-warning: #a35c00;
+  /* 警告浅底 */
+  --ui-color-warning-soft: #fdf1e0;
+  /* 错误、删除、驳回 */
+  --ui-color-danger: #c0392b;
+  /* 错误浅底 */
+  --ui-color-danger-soft: #fbe9e7;
+  /* 提示信息 */
+  --ui-color-info: #2f6690;
+  /* 提示浅底 */
+  --ui-color-info-soft: #e8f0f7;
+  /* 图标和文字之间 */
+  --ui-space-1: 4px;
+  /* 组件内部、紧凑间距 */
+  --ui-space-2: 8px;
+  /* 表单项之间 */
+  --ui-space-3: 12px;
+  /* 卡片内边距、区块内 */
+  --ui-space-4: 16px;
+  /* 区块之间 */
+  --ui-space-6: 24px;
+  /* 页面边距 */
+  --ui-space-8: 32px;
+  /* 按钮、输入框、标签 */
+  --ui-radius-control: 6px;
+  /* 卡片、弹窗。取品牌卡片圆角 */
+  --ui-radius-card: var(--acme-radius-card);
+  /* 界面统一用系统字体 */
+  --ui-font-family: var(--acme-font-body);
+  /* 辅助说明、标签 */
+  --ui-font-size-sm: 12px;
+  /* 正文、表格、表单（默认） */
+  --ui-font-size-md: 14px;
+  /* 区块标题 */
+  --ui-font-size-lg: 16px;
+  /* 页面标题，每页一个 */
+  --ui-font-size-xl: 20px;
+  /* 按钮、输入框高度 */
+  --ui-size-control: 36px;
+  /* 表格行高（标准密度） */
+  --ui-size-row: 44px;
+  /* 弹窗宽度 */
+  --ui-size-modal: 480px;
+  /* 弹窗阴影 */
+  --ui-shadow-modal: 0 12px 32px rgba(20, 24, 28, 0.18);
+}
