@@ -26,6 +26,13 @@
 
 展示站、组件代码、AI 读的文件都出自这一个目录，改一处，三边一起变。
 
+## 在线看
+
+- 规范展示站：https://dayou-inc.github.io/brand-kit/
+- 示范页面：https://dayou-inc.github.io/brand-kit/app/
+
+合并到 main 后由 `.github/workflows/pages.yml` 自动部署。
+
 ## 怎么跑
 
 需要 Node.js 22 或更高版本、本机装有 Chrome（截图用）。

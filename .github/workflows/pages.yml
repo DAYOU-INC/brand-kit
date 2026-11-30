@@ -1,0 +1,43 @@
+name: 规范展示站
+# example-app 的规范展示站（Storybook）部署到 GitHub Pages：根路径是展示站，/app/ 是示范页面
+on:
+  push:
+    branches: [main]
+    paths: [example-app/**, example/**, .github/workflows/pages.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: example-app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: example-app/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build-storybook
+      - run: npm run build -- --outDir storybook-static/app --emptyOutDir
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: example-app/storybook-static
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
