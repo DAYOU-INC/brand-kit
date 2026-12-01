@@ -20,7 +20,7 @@ export default {
   initialGlobals: { theme: 'default' },
   parameters: {
     layout: 'padded',
-    options: { storySort: { order: ['介绍', '主题', '基础样式', '组件', 'UED 规则', ['复核要求和经验', '存量页面改造', '十条规则'], '页面示例'] } },
+    options: { storySort: { order: ['介绍', '主题', '基础样式', '组件', 'UED 规则', ['经验蒸馏', '复核要求和经验', '存量页面改造', '规则正反例'], '页面示例'] } },
   },
   decorators: [
     (Story, { globals }) => (

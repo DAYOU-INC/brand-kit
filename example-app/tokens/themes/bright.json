@@ -1,6 +1,8 @@
 {
   "$name": "明快",
   "$description": "面向员工自助、移动办公、高频轻操作的系统：宽松、圆润、颜色更活泼。只覆盖和标准主题不同的令牌；组件、规则、业务说明都不变。数值出处：Acme 后台设计稿 v1 明快主题（虚构）",
+  "$touch": true,
+  "$touch_note": "面向触屏、移动办公：UED-11 要求控件高度不低于 44px",
   "color": {
     "primary": {
       "value": "#1565d8",
@@ -73,8 +75,8 @@
   },
   "size": {
     "control": {
-      "value": "40px",
-      "description": "按钮、输入框更高，方便点按"
+      "value": "44px",
+      "description": "按钮、输入框按触控尺寸放大，满足 UED-11（明快主题不低于 44px）"
     },
     "row": {
       "value": "52px",

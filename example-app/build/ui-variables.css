@@ -107,8 +107,8 @@
   --ui-font-size-md: 15px;
   /* 页面标题 */
   --ui-font-size-xl: 22px;
-  /* 按钮、输入框更高，方便点按 */
-  --ui-size-control: 40px;
+  /* 按钮、输入框按触控尺寸放大，满足 UED-11（明快主题不低于 44px） */
+  --ui-size-control: 44px;
   /* 表格行高（宽松密度） */
   --ui-size-row: 52px;
   /* 弹窗阴影，带一点主色 */

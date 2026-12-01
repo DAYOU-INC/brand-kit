@@ -16,6 +16,7 @@ const RULES = {
   'UED-05': '表格要有空状态',
   'UED-06': '弹窗要有标题和动作文案',
   'UED-08': '金额列用 money 类型',
+  // UED-11 点击区域足够大：在令牌里检查（scripts/build-tokens.mjs），见文件末尾
 };
 
 const args = process.argv.slice(2);
@@ -105,9 +106,10 @@ for (const file of files) {
 }
 
 // 令牌生成文件要是最新的
-let tokensOk = true;
+// 令牌检查：生成文件是最新的，各主题对比度、控件高度（UED-11）达标
+let tokensOk = true, tokensMsg = '';
 try { execFileSync(process.execPath, [join(ROOT, 'scripts/build-tokens.mjs'), '--check'], { stdio: 'pipe' }); }
-catch { tokensOk = false; }
+catch (e) { tokensOk = false; tokensMsg = String(e.stderr || e.message).trim(); }
 
 problems.sort((a, b) => a.file.localeCompare(b.file) || a.line - b.line);
 for (const p of problems) console.log(`${p.file}:${p.line}  ${p.id} ${RULES[p.id]}：${p.msg}`);
@@ -117,6 +119,6 @@ for (const [f, list] of Object.entries(byFile)) {
   const ids = Object.entries(Object.groupBy(list, (p) => p.id)).map(([id, l]) => `${id}×${l.length}`).join('，');
   console.log(`  ${f}：${list.length} 个（${ids}）`);
 }
-if (!tokensOk) console.log('令牌生成文件不是最新的，运行 npm run tokens');
+if (!tokensOk) console.log(`令牌检查没通过（含 UED-11 点击区域、文字对比度）：\n${tokensMsg}`);
 console.log('规则全文和出处见 ued/README.md；标“AI 审查”的规则不在这里查，按 AGENTS.md 交给 AI 和人审。');
 process.exit(problems.length || !tokensOk ? 1 : 0);

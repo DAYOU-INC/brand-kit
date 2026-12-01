@@ -22,7 +22,8 @@
 | 基础样式 | [tokens/ui-tokens.json](tokens/ui-tokens.json) | 展示站“基础样式” | `build/ui-variables.css`（自动生成） |
 | 主题（标准、明快、严肃） | [ued/主题.md](ued/主题.md)、`tokens/themes/` | 展示站“主题”三栏对比；顶部工具栏可切换 | 外层加 `data-theme`，页面代码不变 |
 | 组件 | [src/components/README.md](src/components/README.md) | 展示站“组件” | `src/components/` |
-| UED 规则 | [ued/README.md](ued/README.md) | 展示站“UED 规则 → 十条规则”（每条有正反例） | `scripts/check-ui.mjs` |
+| UED 规则 | [ued/README.md](ued/README.md) | 展示站“UED 规则 → 规则正反例”（每条有正反例） | `scripts/check-ui.mjs` |
+| 经验蒸馏 | [ued/经验蒸馏.md](ued/经验蒸馏.md) | 展示站“UED 规则 → 经验蒸馏” | — |
 | 复核要求、存量改造 | [ued/复核要求和经验.md](ued/复核要求和经验.md)、[ued/存量页面改造.md](ued/存量页面改造.md) | 展示站“UED 规则”下同名两页（同一份文件渲染） | — |
 | 版本 | [CHANGELOG.md](CHANGELOG.md) | 同一份 | git 标签 |
 
@@ -72,7 +73,7 @@ example-app/
 |---|---|
 | 01 收集 | 品牌素材在 [example/acme](../example/acme/source-index.md)；业务资料整理成 [business/](business/报销系统.md) |
 | 02–04 盘点、比对、提炼 | 得到 UI 令牌、组件清单、UED 规则；方法见仓库根目录的 [docs/方法论.md](../docs/方法论.md) |
-| 05 评审 | `npm run check` 查 7 条“自动检查”规则；第二个 AI 按 [demo/提示词.md](demo/提示词.md) 审其余 3 条；人看截图和展示站裁决 |
+| 05 评审 | `npm run check` 查 8 条“自动检查”规则；第二个 AI 按 [demo/提示词.md](demo/提示词.md) 审其余 4 条；人看截图和展示站裁决 |
 | 06 发布 | 令牌生成 CSS，组件生成展示站，[CHANGELOG.md](CHANGELOG.md) 记版本 |
 | 07 应用 | [AGENTS.md](AGENTS.md) 的场景 A、B、C；参考结果在 `src/pages/` |
 | 08 反馈 | 发现没覆盖的情况，按 [ued/README.md](ued/README.md) 最后一节补规则、补检查、补正反例 |
