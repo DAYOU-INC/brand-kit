@@ -11,7 +11,7 @@
 
 1. [business/报销系统.md](business/报销系统.md)：业务场景、角色、流程、状态、术语。页面上的文字和流程以它为准。
 2. [src/components/README.md](src/components/README.md)：有哪些组件、参数、不要怎么用。
-3. [ued/README.md](ued/README.md)：UED 规则，十条，每条有编号。
+3. [ued/README.md](ued/README.md)：UED 规则，十二条，每条有编号；UED-11、UED-12 是从公开设计体系蒸馏的。
 4. [tokens/ui-tokens.json](tokens/ui-tokens.json)：颜色、间距、字号等令牌。
 
 主题：系统用哪个主题（标准、明快、严肃）由设计负责人定，见 [ued/主题.md](ued/主题.md)。页面代码不因主题改变；不要在页面里按主题写不同的样式。
@@ -58,7 +58,7 @@
 完整的复核要求和常见错误见 [ued/复核要求和经验.md](ued/复核要求和经验.md)；存量页面按 [ued/存量页面改造.md](ued/存量页面改造.md) 的五步做。
 
 1. `npm run check`：必须 0 个问题。
-2. 自己按“AI 审查”的三条规则（UED-07、UED-09、UED-10）逐条过一遍，写下每条的结论和依据。
+2. 自己按“AI 审查”的四条规则（UED-07、UED-09、UED-10、UED-12）逐条过一遍，写下每条的结论和依据。
 3. `npm run shots`（先在另一个终端 `npm run dev`）：截出全部页面和交互状态，放在 `demo/shots/`，交给人看。
 4. 告诉人：做了什么、依据哪些规则、哪些地方库里没有需要决定。
 

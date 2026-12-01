@@ -1,5 +1,6 @@
 // UED 规则正反例：每条规则一组“这样做 / 不要这样”，从组件代码直接渲染。规则全文见 ued/README.md
 // “不要这样”故意写了违反规则的代码，stories 不在 npm run check 的检查范围内
+import { useState } from 'react';
 import { Button, Modal, FormField, Input, Tag, Table, Stack, Card } from '../components/index.js';
 
 function Rule({ id, title, level, why, good, bad }) {
@@ -22,7 +23,7 @@ function Rule({ id, title, level, why, good, bad }) {
   );
 }
 
-export default { title: 'UED 规则/十条规则' };
+export default { title: 'UED 规则/规则正反例' };
 
 export const UED01_颜色只用令牌 = () => (
   <Rule id="UED-01" title="颜色只用令牌" level="必须 · 自动检查" why="色值散在代码里，品牌改色时改不全"
@@ -85,8 +86,36 @@ export const UED10_错误提示说清怎么改 = () => (
     bad={<FormField label="金额（元）" required error="格式错误"><Input defaultValue="62000" /></FormField>} />
 );
 
+export const UED11_点击区域足够大 = () => (
+  <Rule id="UED-11" title="点击区域足够大" level="必须 · 自动检查 · 蒸馏自 WCAG、Material、Apple、Spectrum" why="点不准是触屏和高龄用户最常见的误操作"
+    good={<Stack direction="row" gap={2}><Button>编辑</Button><Button variant="danger" confirm="删除后不能恢复。" confirmOkText="删除">删除</Button></Stack>}
+    bad={<Stack direction="row" gap={1}><button style={{ fontSize: '11px', padding: '1px 4px' }}>编辑</button><button style={{ fontSize: '11px', padding: '1px 4px' }}>删除</button></Stack>} />
+);
+
+// 模拟一次约 1.5 秒的提交
+function SubmitDemo({ withLoading }) {
+  const [busy, setBusy] = useState(false);
+  const [count, setCount] = useState(0);
+  const submit = () => {
+    if (withLoading) setBusy(true);
+    setCount((c) => c + 1);
+    setTimeout(() => setBusy(false), 1500);
+  };
+  return (
+    <Stack gap={2}>
+      <Stack direction="row"><Button variant="primary" loading={busy} onClick={submit}>提交审批</Button></Stack>
+      <span style={{ color: 'var(--ui-color-text-secondary)' }}>已提交 {count} 次{count > 1 ? '：重复提交了' : ''}</span>
+    </Stack>
+  );
+}
+export const UED12_等待要有反馈 = () => (
+  <Rule id="UED-12" title="等待要有反馈" level="必须 · AI 审查 · 蒸馏自 Nielsen Norman Group 响应时间研究" why="以为没点上就再点一次，报销单就重复提交了。两边都快速连点几下试试"
+    good={<SubmitDemo withLoading />}
+    bad={<SubmitDemo withLoading={false} />} />
+);
+
 export const 总览 = () => (
-  <Card title="十条规则怎么查">
-    <p style={{ margin: 0 }}>标“自动检查”的 7 条由 npm run check 查，报错里带规则编号；标“AI 审查”的 3 条由第二个 AI 审，最后由人看截图、对照本站确认。规则全文、依据和出处见仓库里的 ued/README.md。</p>
+  <Card title="十二条规则怎么查">
+    <p style={{ margin: 0 }}>标“自动检查”的 8 条由 npm run check 查，报错里带规则编号；标“AI 审查”的 4 条由第二个 AI 审，最后由人看截图、对照本站确认。规则全文、依据和出处见仓库里的 ued/README.md。</p>
   </Card>
 );

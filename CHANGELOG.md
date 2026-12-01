@@ -7,6 +7,7 @@
 - 新增示例 [example-app/](example-app/README.md)：虚构的 Acme 报销后台。在品牌令牌之上加一层 UI 令牌，配 12 个只读令牌的 React 组件、10 条带编号和出处的 UED 规则（7 条由 `npm run check` 自动检查）、业务说明和模板、从代码生成的规范展示站（Storybook），以及 AI 入口说明（新页面直接生成、线框套规范、存量页面换皮或重建三种场景）和现场演示脚本。只新增示例，发布包内容不变
 - example-app 新增主题：明快、严肃，只换令牌，组件、规则、页面代码不变；令牌生成时检查各主题文字对比度（≥ 4.5:1）
 - example-app 新增 UED 使用说明：复核要求和经验、存量页面改造，展示站同步显示
+- example-app 新增 UED 经验蒸馏说明，以及从公开设计体系和研究蒸馏的 UED-11（点击区域，自动检查）、UED-12（等待反馈）
 - CI：新增 example-app 的检查和构建；规范展示站和示范页面自动部署到 GitHub Pages（https://dayou-inc.github.io/brand-kit/）
 
 ## v0.3.6（2026-11-20）
