@@ -6,11 +6,11 @@
       "description": "主按钮、链接、选中态。取品牌主色"
     },
     "primary-hover": {
-      "value": "color-mix(in srgb, {acme.color.brand.primary} 80%, black)",
-      "description": "主色悬停、按下。由主色加深 20% 得到，主色改了跟着变"
+      "value": "color-mix(in srgb, {ui.color.primary} 80%, black)",
+      "description": "主色悬停、按下。由主色加深 20% 得到，主色或主题变了跟着变"
     },
     "primary-soft": {
-      "value": "color-mix(in srgb, {acme.color.brand.primary} 10%, white)",
+      "value": "color-mix(in srgb, {ui.color.primary} 10%, white)",
       "description": "选中行、悬停行、聚焦外圈。由主色调浅得到"
     },
     "text": {
@@ -19,7 +19,7 @@
     },
     "text-secondary": {
       "value": "#5b6470",
-      "description": "说明文字、表头。白底上 5.9:1"
+      "description": "说明文字、表头。白底上 6.0:1"
     },
     "text-disabled": {
       "value": "#9aa3ad",
@@ -38,7 +38,7 @@
       "description": "输入框、表格、卡片描边"
     },
     "success": {
-      "value": "#2e7d4f",
+      "value": "#2a7448",
       "description": "成功、已通过。只和文字一起用"
     },
     "success-soft": {

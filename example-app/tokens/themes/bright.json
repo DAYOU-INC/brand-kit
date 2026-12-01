@@ -1,0 +1,90 @@
+{
+  "$name": "明快",
+  "$description": "面向员工自助、移动办公、高频轻操作的系统：宽松、圆润、颜色更活泼。只覆盖和标准主题不同的令牌；组件、规则、业务说明都不变。数值出处：Acme 后台设计稿 v1 明快主题（虚构）",
+  "color": {
+    "primary": {
+      "value": "#1565d8",
+      "description": "主按钮、链接。明亮的蓝，白字在上 5.4:1"
+    },
+    "text-secondary": {
+      "value": "#4f5d75",
+      "description": "说明文字"
+    },
+    "bg": {
+      "value": "#f3f6fc",
+      "description": "页面底色，略带蓝"
+    },
+    "border": {
+      "value": "#d6deeb",
+      "description": "描边，偏蓝的浅灰"
+    },
+    "success": {
+      "value": "#137a4b",
+      "description": "成功、已通过"
+    },
+    "success-soft": {
+      "value": "#ddf5e8",
+      "description": "成功浅底，比标准主题更饱和"
+    },
+    "warning": {
+      "value": "#9a5200",
+      "description": "警告、待补充"
+    },
+    "warning-soft": {
+      "value": "#ffeccc",
+      "description": "警告浅底"
+    },
+    "danger": {
+      "value": "#c62828",
+      "description": "错误、删除、驳回"
+    },
+    "danger-soft": {
+      "value": "#fde4e4",
+      "description": "错误浅底"
+    },
+    "info": {
+      "value": "#1557b0",
+      "description": "提示信息"
+    },
+    "info-soft": {
+      "value": "#e1ecff",
+      "description": "提示浅底"
+    }
+  },
+  "radius": {
+    "control": {
+      "value": "10px",
+      "description": "按钮、输入框、标签更圆"
+    },
+    "card": {
+      "value": "16px",
+      "description": "卡片、弹窗更圆"
+    }
+  },
+  "font": {
+    "size-md": {
+      "value": "15px",
+      "description": "正文略大，适合移动和触屏"
+    },
+    "size-xl": {
+      "value": "22px",
+      "description": "页面标题"
+    }
+  },
+  "size": {
+    "control": {
+      "value": "40px",
+      "description": "按钮、输入框更高，方便点按"
+    },
+    "row": {
+      "value": "52px",
+      "description": "表格行高（宽松密度）"
+    }
+  },
+  "shadow": {
+    "modal": {
+      "value": "0 16px 40px rgba(21, 101, 216, 0.18)",
+      "description": "弹窗阴影，带一点主色"
+    }
+  }
+}
