@@ -13,6 +13,8 @@
 
 AI 有明确的入口（`AGENTS.md`），分两种角色：维护品牌库的 AI，和在其他项目里使用规范的 AI。
 
+**在线看示例（不用安装）**：[规范展示站](https://dayou-inc.github.io/brand-kit/)（基础样式、组件、UED 规则正反例）· [示范页面](https://dayou-inc.github.io/brand-kit/app/)（AI 出的页面、存量页面换皮和重建前后）。说明见 [example-app/](example-app/README.md)。
+
 ## 先看什么
 
 | 你是 | 读 |
