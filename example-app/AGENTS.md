@@ -14,6 +14,8 @@
 3. [ued/README.md](ued/README.md)：UED 规则，十条，每条有编号。
 4. [tokens/ui-tokens.json](tokens/ui-tokens.json)：颜色、间距、字号等令牌。
 
+主题：系统用哪个主题（标准、明快、严肃）由设计负责人定，见 [ued/主题.md](ued/主题.md)。页面代码不因主题改变；不要在页面里按主题写不同的样式。
+
 四条底线：
 
 - 只用组件库里的组件和令牌。需要的组件或令牌没有，**停下来说“库里没有 X”**，列出你建议怎么加，交给人决定；不要自己拼一个，也不要编一个令牌名。
@@ -62,7 +64,7 @@
 
 ## 四、维护规范
 
-- 令牌：只改 [tokens/ui-tokens.json](tokens/ui-tokens.json)，然后 `npm run tokens`；品牌色等品牌令牌在上一级的 [example/acme/tokens.json](../example/acme/tokens.json)，改完在 brand-kit 根目录运行 `node src/cli.mjs build --root example`。
+- 令牌：只改 [tokens/ui-tokens.json](tokens/ui-tokens.json) 或 `tokens/themes/` 里的主题文件，然后 `npm run tokens`（会检查各主题的对比度）；品牌色等品牌令牌在上一级的 [example/acme/tokens.json](../example/acme/tokens.json)，改完在 brand-kit 根目录运行 `node src/cli.mjs build --root example`。
 - 组件：改 `src/components/`，同时改组件开头的注释、[组件清单](src/components/README.md) 和对应的 stories。
 - 规则：按 [ued/README.md](ued/README.md) 最后一节做；能自动检查的同时改 `scripts/check-ui.mjs`。
 - 每次改动在 [CHANGELOG.md](CHANGELOG.md) 记一笔，`npm run check` 通过再提交。

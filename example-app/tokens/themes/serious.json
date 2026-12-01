@@ -1,0 +1,112 @@
+{
+  "$name": "严肃",
+  "$description": "面向财务、审批、合规、数据密集的系统：紧凑、方正、颜色克制，只把颜色留给状态和主操作。只覆盖和标准主题不同的令牌；组件、规则、业务说明都不变。数值出处：Acme 后台设计稿 v1 严肃主题（虚构）",
+  "color": {
+    "primary": {
+      "value": "#1f2a44",
+      "description": "主按钮。深藏青，白字在上 14.3:1"
+    },
+    "text": {
+      "value": "#1a1d21",
+      "description": "正文"
+    },
+    "text-secondary": {
+      "value": "#4a5059",
+      "description": "说明文字、表头"
+    },
+    "bg": {
+      "value": "#f0f1f2",
+      "description": "页面底色，中性灰"
+    },
+    "border": {
+      "value": "#c4c9cf",
+      "description": "描边更明显，表格线清楚"
+    },
+    "success": {
+      "value": "#2d6a3e",
+      "description": "成功、已通过，降低饱和度"
+    },
+    "success-soft": {
+      "value": "#e9f0eb",
+      "description": "成功浅底"
+    },
+    "warning": {
+      "value": "#7a5200",
+      "description": "警告、待补充"
+    },
+    "warning-soft": {
+      "value": "#f4eddd",
+      "description": "警告浅底"
+    },
+    "danger": {
+      "value": "#9b2c2c",
+      "description": "错误、删除、驳回"
+    },
+    "danger-soft": {
+      "value": "#f4e6e6",
+      "description": "错误浅底"
+    },
+    "info": {
+      "value": "#2b4a6f",
+      "description": "提示信息"
+    },
+    "info-soft": {
+      "value": "#e7ecf2",
+      "description": "提示浅底"
+    }
+  },
+  "radius": {
+    "control": {
+      "value": "2px",
+      "description": "按钮、输入框、标签接近直角"
+    },
+    "card": {
+      "value": "4px",
+      "description": "卡片、弹窗"
+    }
+  },
+  "space": {
+    "4": {
+      "value": "12px",
+      "description": "卡片内边距更紧凑"
+    },
+    "6": {
+      "value": "16px",
+      "description": "区块之间更紧凑"
+    },
+    "8": {
+      "value": "24px",
+      "description": "页面边距更窄，一屏放更多内容"
+    }
+  },
+  "font": {
+    "size-md": {
+      "value": "13px",
+      "description": "正文、表格，数据密集时一屏看更多行"
+    },
+    "size-lg": {
+      "value": "15px",
+      "description": "区块标题"
+    },
+    "size-xl": {
+      "value": "18px",
+      "description": "页面标题"
+    }
+  },
+  "size": {
+    "control": {
+      "value": "32px",
+      "description": "按钮、输入框更矮"
+    },
+    "row": {
+      "value": "36px",
+      "description": "表格行高（紧凑密度）"
+    }
+  },
+  "shadow": {
+    "modal": {
+      "value": "0 4px 12px rgba(0, 0, 0, 0.2)",
+      "description": "弹窗阴影，克制"
+    }
+  }
+}

@@ -1,15 +1,17 @@
-/* Acme 后台 UI 令牌：由 tokens/ui-tokens.json 生成，不要手改。先引入 ../example/build/acme/variables.css */
+/* Acme 后台 UI 令牌：由 tokens/ui-tokens.json 和 tokens/themes/*.json 生成，不要手改。先引入 ../example/build/acme/variables.css */
+/* 标准主题写在 :root（嵌在其他主题里时用 data-theme="default" 切回）；其他主题给外层元素加 data-theme="<主题>" 生效，只覆盖不同的令牌 */
 
-:root {
+:root,
+[data-theme="default"] {
   /* 主按钮、链接、选中态。取品牌主色 */
   --ui-color-primary: var(--acme-color-brand-primary);
-  /* 主色悬停、按下。由主色加深 20% 得到，主色改了跟着变 */
-  --ui-color-primary-hover: color-mix(in srgb, var(--acme-color-brand-primary) 80%, black);
+  /* 主色悬停、按下。由主色加深 20% 得到，主色或主题变了跟着变 */
+  --ui-color-primary-hover: color-mix(in srgb, var(--ui-color-primary) 80%, black);
   /* 选中行、悬停行、聚焦外圈。由主色调浅得到 */
-  --ui-color-primary-soft: color-mix(in srgb, var(--acme-color-brand-primary) 10%, white);
+  --ui-color-primary-soft: color-mix(in srgb, var(--ui-color-primary) 10%, white);
   /* 正文、标题 */
   --ui-color-text: var(--acme-color-brand-ink);
-  /* 说明文字、表头。白底上 5.9:1 */
+  /* 说明文字、表头。白底上 6.0:1 */
   --ui-color-text-secondary: #5b6470;
   /* 禁用文字，只用于禁用态 */
   --ui-color-text-disabled: #9aa3ad;
@@ -20,7 +22,7 @@
   /* 输入框、表格、卡片描边 */
   --ui-color-border: #d9dee3;
   /* 成功、已通过。只和文字一起用 */
-  --ui-color-success: #2e7d4f;
+  --ui-color-success: #2a7448;
   /* 成功浅底 */
   --ui-color-success-soft: #e7f4ec;
   /* 警告、待处理。只和文字一起用 */
@@ -69,4 +71,106 @@
   --ui-size-modal: 480px;
   /* 弹窗阴影 */
   --ui-shadow-modal: 0 12px 32px rgba(20, 24, 28, 0.18);
+}
+
+/* 主题：明快。面向员工自助、移动办公、高频轻操作的系统：宽松、圆润、颜色更活泼。只覆盖和标准主题不同的令牌；组件、规则、业务说明都不变。数值出处：Acme 后台设计稿 v1 明快主题（虚构） */
+[data-theme="bright"] {
+  /* 主按钮、链接。明亮的蓝，白字在上 5.4:1 */
+  --ui-color-primary: #1565d8;
+  /* 说明文字 */
+  --ui-color-text-secondary: #4f5d75;
+  /* 页面底色，略带蓝 */
+  --ui-color-bg: #f3f6fc;
+  /* 描边，偏蓝的浅灰 */
+  --ui-color-border: #d6deeb;
+  /* 成功、已通过 */
+  --ui-color-success: #137a4b;
+  /* 成功浅底，比标准主题更饱和 */
+  --ui-color-success-soft: #ddf5e8;
+  /* 警告、待补充 */
+  --ui-color-warning: #9a5200;
+  /* 警告浅底 */
+  --ui-color-warning-soft: #ffeccc;
+  /* 错误、删除、驳回 */
+  --ui-color-danger: #c62828;
+  /* 错误浅底 */
+  --ui-color-danger-soft: #fde4e4;
+  /* 提示信息 */
+  --ui-color-info: #1557b0;
+  /* 提示浅底 */
+  --ui-color-info-soft: #e1ecff;
+  /* 按钮、输入框、标签更圆 */
+  --ui-radius-control: 10px;
+  /* 卡片、弹窗更圆 */
+  --ui-radius-card: 16px;
+  /* 正文略大，适合移动和触屏 */
+  --ui-font-size-md: 15px;
+  /* 页面标题 */
+  --ui-font-size-xl: 22px;
+  /* 按钮、输入框更高，方便点按 */
+  --ui-size-control: 40px;
+  /* 表格行高（宽松密度） */
+  --ui-size-row: 52px;
+  /* 弹窗阴影，带一点主色 */
+  --ui-shadow-modal: 0 16px 40px rgba(21, 101, 216, 0.18);
+  /* 主色悬停、按下。由主色加深 20% 得到，主色或主题变了跟着变 */
+  --ui-color-primary-hover: color-mix(in srgb, var(--ui-color-primary) 80%, black);
+  /* 选中行、悬停行、聚焦外圈。由主色调浅得到 */
+  --ui-color-primary-soft: color-mix(in srgb, var(--ui-color-primary) 10%, white);
+}
+
+/* 主题：严肃。面向财务、审批、合规、数据密集的系统：紧凑、方正、颜色克制，只把颜色留给状态和主操作。只覆盖和标准主题不同的令牌；组件、规则、业务说明都不变。数值出处：Acme 后台设计稿 v1 严肃主题（虚构） */
+[data-theme="serious"] {
+  /* 主按钮。深藏青，白字在上 14.3:1 */
+  --ui-color-primary: #1f2a44;
+  /* 正文 */
+  --ui-color-text: #1a1d21;
+  /* 说明文字、表头 */
+  --ui-color-text-secondary: #4a5059;
+  /* 页面底色，中性灰 */
+  --ui-color-bg: #f0f1f2;
+  /* 描边更明显，表格线清楚 */
+  --ui-color-border: #c4c9cf;
+  /* 成功、已通过，降低饱和度 */
+  --ui-color-success: #2d6a3e;
+  /* 成功浅底 */
+  --ui-color-success-soft: #e9f0eb;
+  /* 警告、待补充 */
+  --ui-color-warning: #7a5200;
+  /* 警告浅底 */
+  --ui-color-warning-soft: #f4eddd;
+  /* 错误、删除、驳回 */
+  --ui-color-danger: #9b2c2c;
+  /* 错误浅底 */
+  --ui-color-danger-soft: #f4e6e6;
+  /* 提示信息 */
+  --ui-color-info: #2b4a6f;
+  /* 提示浅底 */
+  --ui-color-info-soft: #e7ecf2;
+  /* 按钮、输入框、标签接近直角 */
+  --ui-radius-control: 2px;
+  /* 卡片、弹窗 */
+  --ui-radius-card: 4px;
+  /* 卡片内边距更紧凑 */
+  --ui-space-4: 12px;
+  /* 区块之间更紧凑 */
+  --ui-space-6: 16px;
+  /* 页面边距更窄，一屏放更多内容 */
+  --ui-space-8: 24px;
+  /* 正文、表格，数据密集时一屏看更多行 */
+  --ui-font-size-md: 13px;
+  /* 区块标题 */
+  --ui-font-size-lg: 15px;
+  /* 页面标题 */
+  --ui-font-size-xl: 18px;
+  /* 按钮、输入框更矮 */
+  --ui-size-control: 32px;
+  /* 表格行高（紧凑密度） */
+  --ui-size-row: 36px;
+  /* 弹窗阴影，克制 */
+  --ui-shadow-modal: 0 4px 12px rgba(0, 0, 0, 0.2);
+  /* 主色悬停、按下。由主色加深 20% 得到，主色或主题变了跟着变 */
+  --ui-color-primary-hover: color-mix(in srgb, var(--ui-color-primary) 80%, black);
+  /* 选中行、悬停行、聚焦外圈。由主色调浅得到 */
+  --ui-color-primary-soft: color-mix(in srgb, var(--ui-color-primary) 10%, white);
 }

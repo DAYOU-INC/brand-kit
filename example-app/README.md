@@ -20,6 +20,7 @@
 | 入口和用法 | [AGENTS.md](AGENTS.md) | 本页 | — |
 | 业务信息 | [business/报销系统.md](business/报销系统.md)（按 [模板](business/模板.md) 写） | 同一份 | — |
 | 基础样式 | [tokens/ui-tokens.json](tokens/ui-tokens.json) | 展示站“基础样式” | `build/ui-variables.css`（自动生成） |
+| 主题（标准、明快、严肃） | [ued/主题.md](ued/主题.md)、`tokens/themes/` | 展示站“主题”三栏对比；顶部工具栏可切换 | 外层加 `data-theme`，页面代码不变 |
 | 组件 | [src/components/README.md](src/components/README.md) | 展示站“组件” | `src/components/` |
 | UED 规则 | [ued/README.md](ued/README.md) | 展示站“UED 规则”（每条有正反例） | `scripts/check-ui.mjs` |
 | 版本 | [CHANGELOG.md](CHANGELOG.md) | 同一份 | git 标签 |
@@ -29,7 +30,7 @@
 ## 在线看
 
 - 规范展示站：https://dayou-inc.github.io/brand-kit/
-- 示范页面：https://dayou-inc.github.io/brand-kit/app/
+- 示范页面：https://dayou-inc.github.io/brand-kit/app/ （右上角可以切换主题；地址加 `?theme=bright` 或 `?theme=serious` 直接打开明快、严肃主题）
 
 合并到 main 后由 `.github/workflows/pages.yml` 自动部署。
 
@@ -54,8 +55,8 @@ npm run tokens           # 改了 tokens/ui-tokens.json 之后重新生成
 example-app/
 ├── AGENTS.md            AI 入口：先读什么、三种场景怎么做、交付前自检
 ├── business/            业务说明和模板
-├── tokens/              UI 令牌（数值只在这里定义，引用 ../example 的品牌令牌）
-├── build/               由令牌生成的 CSS，不要手改
+├── tokens/              UI 令牌（数值只在这里定义，引用 ../example 的品牌令牌）；themes/ 是明快、严肃主题
+├── build/               由令牌生成的 CSS 和各主题对比度表，不要手改
 ├── ued/                 UED 规则
 ├── src/components/      组件代码和组件清单
 ├── src/pages/           示范页面：场景 A、B 的参考结果，legacy/ 是存量页面改造前后
