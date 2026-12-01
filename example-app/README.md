@@ -22,7 +22,8 @@
 | 基础样式 | [tokens/ui-tokens.json](tokens/ui-tokens.json) | 展示站“基础样式” | `build/ui-variables.css`（自动生成） |
 | 主题（标准、明快、严肃） | [ued/主题.md](ued/主题.md)、`tokens/themes/` | 展示站“主题”三栏对比；顶部工具栏可切换 | 外层加 `data-theme`，页面代码不变 |
 | 组件 | [src/components/README.md](src/components/README.md) | 展示站“组件” | `src/components/` |
-| UED 规则 | [ued/README.md](ued/README.md) | 展示站“UED 规则”（每条有正反例） | `scripts/check-ui.mjs` |
+| UED 规则 | [ued/README.md](ued/README.md) | 展示站“UED 规则 → 十条规则”（每条有正反例） | `scripts/check-ui.mjs` |
+| 复核要求、存量改造 | [ued/复核要求和经验.md](ued/复核要求和经验.md)、[ued/存量页面改造.md](ued/存量页面改造.md) | 展示站“UED 规则”下同名两页（同一份文件渲染） | — |
 | 版本 | [CHANGELOG.md](CHANGELOG.md) | 同一份 | git 标签 |
 
 展示站、组件代码、AI 读的文件都出自这一个目录，改一处，三边一起变。

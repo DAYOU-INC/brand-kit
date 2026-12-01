@@ -22,7 +22,7 @@ function Rule({ id, title, level, why, good, bad }) {
   );
 }
 
-export default { title: 'UED 规则' };
+export default { title: 'UED 规则/十条规则' };
 
 export const UED01_颜色只用令牌 = () => (
   <Rule id="UED-01" title="颜色只用令牌" level="必须 · 自动检查" why="色值散在代码里，品牌改色时改不全"
